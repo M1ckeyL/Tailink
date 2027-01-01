@@ -1,7 +1,7 @@
 <p align="center"><img src="Tailink.png" width="84" alt="Tailink"></p>
 <h1 align="center">Tailink · 尾链</h1>
 <p align="center">把微信公众号的往期推文做成文末推荐卡片。</p>
-<p align="center"><a href="https://github.com/Mickey180/Tailink/releases/latest/download/Tailink-Windows-x64-2.2.1.zip"><strong>下载 Windows 版 2.2.1</strong></a>　·　<a href="https://github.com/Mickey180/Tailink/releases">版本记录</a></p>
+<p align="center"><a href="https://github.com/M1ckeyL/Tailink/releases/latest/download/Tailink-Windows-x64-2.2.1.zip"><strong>下载 Windows 版 2.2.1</strong></a>　·　<a href="https://github.com/M1ckeyL/Tailink/releases">版本记录</a></p>
 
 一个压缩包包含 **Windows 64 位免安装程序、Edge / Chrome 扩展和中文教程**。解压一次即可使用。只想下载封面也可以单独使用扩展。
 
